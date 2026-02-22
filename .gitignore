@@ -1,0 +1,23 @@
+# JAAD dataset (large files)
+JAAD/JAAD_clips/
+JAAD/images/
+JAAD/data_cache/
+JAAD_clips.zip
+
+# Checkpoints
+checkpoints/
+
+# Visualizations (generated)
+visualizations/
+
+#                      
+  Python
+__pycache__/
+*.pyc
+*.pyo
+.venv*/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
